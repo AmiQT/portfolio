@@ -6,48 +6,48 @@ const baseUrl = import.meta.env.BASE_URL;
 
 const project = {
     title: "Go-Lumina",
-    type: "High-Performance Reverse Proxy",
+    type: "API Gateway & Distributed Caching Proxy",
     category: "devops",
     status: "active",
-    description: "High-performance caching reverse proxy engineered in Go (1.26+). Sustains 7,500 RPS and handles 1,000,000 concurrent requests using custom worker-pools and thread-safe LRU caching.",
-    tech: ["Go 1.26+", "Docker (Multi-stage)", "LRU Cache", "Singleflight", "Rate Limiting", "UPX"],
+    description: "API Gateway and distributed caching proxy engineered in Go (1.26+). Provides round-robin load balancing with active health checks, hybrid LRU + Redis caching with Stale-While-Revalidate (SWR), singleflight stampede protection, Hystrix-style circuit breaker, IP token-bucket rate limiting, and native Prometheus/Grafana observability.",
+    tech: ["Go 1.26+", "Redis", "Docker Compose", "Prometheus", "Grafana", "Singleflight", "Circuit Breaker", "LRU Cache"],
     github: "https://github.com/AmiQT/go-lumina",
 };
 
 const stats = [
-    { label: "Peak RPS", value: "7,500" },
-    { label: "Concurrency", value: "1M Req" },
-    { label: "Image Size", value: "~15MB" },
-    { label: "Build Time", value: "<10s" },
+    { label: "Cache Modes", value: "LRU + Redis" },
+    { label: "Resilience", value: "CB + SWR" },
+    { label: "Rate Limit Map", value: "10K IPs" },
+    { label: "CI Validation", value: "Race Test" },
 ];
 
 const features = [
     {
         icon: "settings",
-        title: "Thread-Safe LRU Cache",
-        desc: "Custom implementation using hashicorp/golang-lru to reduce backend load by 60%.",
+        title: "Hybrid Caching (LRU + Redis) & SWR",
+        desc: "Switch seamlessly between local hashicorp/golang-lru and Redis distributed cache with Stale-While-Revalidate background refresh and per-process singleflight coalescing.",
         highlight: true,
     },
     {
+        icon: "shield",
+        title: "Circuit Breaker & IP Rate Limiting",
+        desc: "Hystrix-style circuit breaker with stale fallback and recovery probing, paired with per-IP token-bucket rate limiting (bounded 10k-entry map with 5-minute idle eviction).",
+    },
+    {
         icon: "lightning",
-        title: "Request Coalescing",
-        desc: "Singleflight integration to prevent cache stampede for high-traffic keys.",
+        title: "Round-Robin Load Balancing",
+        desc: "Distributes traffic across multiple upstream servers with active health checks, strict upstream timeouts, and safe cache bypass rules for authenticated/non-200 responses.",
     },
     {
-        icon: "kubernetes",
-        title: "Worker Pool Architecture",
-        desc: "Custom Go worker-pools to optimize CPU usage during high concurrency bursts.",
-    },
-    {
-        icon: "document",
-        title: "Docker Optimization",
-        desc: "Multi-stage builds with UPX compression for ultra-lean production artifacts.",
+        icon: "antenna",
+        title: "Prometheus & Grafana Observability",
+        desc: "Native /metrics endpoint exposing request, cache hit/miss, and circuit-trip counters with pre-configured Grafana dashboards, Docker Compose stack, and CI go test -race validation.",
     },
 ];
 ---
 
 <Layout
-    title="Go-Lumina | High-Performance Proxy | Noor Azami"
+    title="Go-Lumina | API Gateway & Caching Proxy | Noor Azami"
     description={project.description}
     canonical="/projects/go-lumina"
 >

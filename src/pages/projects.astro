@@ -7,8 +7,8 @@ const baseUrl = import.meta.env.BASE_URL;
 
 const categoryMeta = {
     devops: { label: "DevOps", color: "text-blue-400", bg: "bg-blue-500/15", border: "border-blue-500/30" },
-    dev:    { label: "Dev",    color: "text-violet-400", bg: "bg-violet-500/15", border: "border-violet-500/30" },
-    it:     { label: "IT Support", color: "text-amber-400", bg: "bg-amber-500/15", border: "border-amber-500/30" },
+    dev:    { label: "Software & AI", color: "text-violet-400", bg: "bg-violet-500/15", border: "border-violet-500/30" },
+    it:     { label: "System Automation", color: "text-amber-400", bg: "bg-amber-500/15", border: "border-amber-500/30" },
 };
 
 const statusMeta = {
@@ -52,10 +52,10 @@ const itCount     = allProjects.filter(p => p.category === "it").length;
                 DevOps <span class="ml-1 text-xs">{devopsCount}</span>
             </button>
             <button data-filter="dev" class="filter-tab px-3 py-1.5 text-sm font-medium rounded-md text-[#8b949e] border border-[#30363d] hover:border-violet-500/40 hover:text-violet-400 transition-colors">
-                Dev <span class="ml-1 text-xs">{devCount}</span>
+                Software &amp; AI <span class="ml-1 text-xs">{devCount}</span>
             </button>
             <button data-filter="it" class="filter-tab px-3 py-1.5 text-sm font-medium rounded-md text-[#8b949e] border border-[#30363d] hover:border-amber-500/40 hover:text-amber-400 transition-colors">
-                IT Support <span class="ml-1 text-xs">{itCount}</span>
+                System Automation <span class="ml-1 text-xs">{itCount}</span>
             </button>
         </div>
 

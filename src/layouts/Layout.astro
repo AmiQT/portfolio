@@ -54,32 +54,35 @@ const currentPath = Astro.url.pathname.replace(/\/$/, "") || "/";
 		<meta property="og:description" content={description} />
 		<meta property="og:image" content={`${siteUrl}/${image}`} />
 		<meta property="og:site_name" content="Noor Azami - Portfolio" />
-		<meta property="twitter:card" content="summary_large_image" />
-		<meta property="twitter:url" content={fullUrl} />
-		<meta property="twitter:title" content={title} />
-		<meta property="twitter:description" content={description} />
-		<meta property="twitter:image" content={`${siteUrl}/${image}`} />
+		<meta name="twitter:card" content="summary_large_image" />
+		<meta name="twitter:url" content={fullUrl} />
+		<meta name="twitter:title" content={title} />
+		<meta name="twitter:description" content={description} />
+		<meta name="twitter:image" content={`${siteUrl}/${image}`} />
 		<meta name="robots" content="index, follow" />
 		<meta name="author" content="Noor Azami" />
-		<meta name="keywords" content="DevOps Engineer, SRE, Cloud Infrastructure, CI/CD, Kubernetes, Docker, Automation, Portfolio, Noor Azami" />
+		<meta name="keywords" content="DevOps Engineer, Cloud Engineer, System Engineer, AI Engineer, SRE, AWS, Azure, Kubernetes, Terraform, Docker, CI/CD, System Automation, Agentic AI, MCP, RAG, Portfolio, Muhammad Noor Azami, AmiQT" />
 		<link rel="preload" href={import.meta.env.BASE_URL + "assets/profile.webp"} as="image" />
 		<link rel="preconnect" href="https://fonts.googleapis.com" />
 		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
 		<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lexend:wght@400;500;600;700&display=swap" rel="stylesheet" />
-		<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
-		<script type="application/ld+json" set:html={JSON.stringify({
+		<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" media="print" onload="this.media='all'" />
+		<noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" /></noscript>
+		<script is:inline type="application/ld+json" set:html={JSON.stringify({
 			"@context": "https://schema.org",
 			"@type": "Person",
-			name: "Noor Azami",
-			jobTitle: "DevOps Engineer",
-			description: "DevOps Engineer and SRE with a background in IT Support and Software Development, passionate about building scalable infrastructure and automation pipelines.",
+			name: "Muhammad Noor Azami",
+			alternateName: "AmiQT",
+			jobTitle: "DevOps, Cloud, System & AI Engineer",
+			description: "Architecting resilient cloud infrastructure, enterprise system automation, and CI/CD pipelines. Specialized in Kubernetes, Zero-Trust security, and production Agentic AI systems (MCP & RAG).",
 			url: siteUrl,
 			image: `${siteUrl}/assets/profile.webp`,
 			email: "noorazami@outlook.my",
 			telephone: "+6013-8799702",
 			address: { "@type": "PostalAddress", addressCountry: "MY" },
 			alumniOf: { "@type": "CollegeOrUniversity", name: "Universiti Tun Hussein Onn Malaysia" },
-			knowsAbout: ["DevOps", "Cloud Infrastructure", "CI/CD", "IT Support", "Software Development"],
+			knowsAbout: ["DevOps", "Cloud Engineering", "System Automation", "AI Engineering", "Agentic AI", "MCP", "RAG", "AWS", "Microsoft Azure", "Kubernetes", "Terraform", "Docker", "CI/CD", "Zero-Trust Security"],
 			sameAs: ["https://www.linkedin.com/in/noor-azami/", "https://github.com/AmiQT"],
 		})}></script>
 	</head>
@@ -177,8 +180,8 @@ const currentPath = Astro.url.pathname.replace(/\/$/, "") || "/";
 			</div>
 		</footer>
 
-		<script src="/js/main.js" is:inline></script>
-		<script src="/js/back-to-top.js" is:inline></script>
+		<script src="/js/main.js" is:inline defer></script>
+		<script src="/js/back-to-top.js" is:inline defer></script>
 		<script is:inline>
 			document.getElementById("mobile-menu-btn")?.addEventListener("click", () => {
 				document.getElementById("mobile-menu")?.classList.toggle("hidden");

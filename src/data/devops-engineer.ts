@@ -1,17 +1,23 @@
 export const profile = {
     name: "Muhammad Noor Azami",
     nickname: "Ami / AmiQT",
-    role: "AI-Enhanced Systems & Cloud Engineer",
+    role: "DevOps, Cloud, System & AI Engineer",
+    roles: [
+        "DevOps Engineer",
+        "Cloud Engineer",
+        "System Engineer",
+        "AI Engineer"
+    ],
     tagline: "Building resilient infrastructure through automation and AI-assisted engineering.",
     status: "IT Support, Junior Engineer @ DayOne | Seeking Cloud / DevOps Roles",
     internship: "IT Support, Junior Engineer at DayOne · Seeking Cloud / DevOps Roles",
-    location: ["Remote", "Hybrid", "On-site"],
-    bio: "Architecting scalable cloud infrastructure and automating mission-critical deployment pipelines. Specialized in Zero-Trust security, CI/CD orchestration, and AI-accelerated dev workflows.",
+    location: ["Remote", "Hybrid"],
+    bio: "Architecting resilient cloud infrastructure, enterprise system automation, and CI/CD pipelines. Specialized in Kubernetes, Zero-Trust security, and production Agentic AI systems (MCP & RAG).",
     avatar: "assets/profile.webp",
     resume: "assets/Muhammad_Noor_Azami_Resume.pdf",
     github: "https://github.com/AmiQT",
     linkedin: "https://www.linkedin.com/in/noor-azami/",
-    portfolio: "https://amiqt.github.io/portfolio"
+    portfolio: "https://www.noorazami.me"
 };
 
 export const techStack = {
@@ -28,6 +34,7 @@ export const techStack = {
     ],
     frontend: [
         { name: "React", devicon: "devicon-react-plain" },
+        { name: "Next.js", devicon: "devicon-nextjs-plain" },
         { name: "Flutter", devicon: "devicon-flutter-plain" },
         { name: "Astro", devicon: "devicon-astro-plain" },
         { name: "Tailwind CSS", devicon: "devicon-tailwindcss-plain" },
@@ -36,7 +43,12 @@ export const techStack = {
     infrastructure: [
         { name: "AWS (EC2, VPC, IAM, S3)", devicon: "devicon-amazonwebservices-plain-wordmark" },
         { name: "AWS Cloud Support & Troubleshooting", devicon: "devicon-amazonwebservices-plain-wordmark" },
+        { name: "Microsoft Azure", devicon: "devicon-azure-plain" },
+        { name: "Google Cloud (GCP)", devicon: "devicon-googlecloud-plain" },
+        { name: "Linux", devicon: "devicon-linux-plain" },
         { name: "Microsoft Active Directory (AD)", devicon: "" },
+        { name: "Microsoft 365 (M365)", devicon: "" },
+        { name: "WinRM / WMI", devicon: "" },
         { name: "Docker & Containerization", devicon: "devicon-docker-plain" },
         { name: "Cloudflare Zero Trust", devicon: "" },
         { name: "Terraform (IaC)", devicon: "devicon-terraform-plain" },
@@ -44,11 +56,11 @@ export const techStack = {
         { name: "Ansible (IaC)", devicon: "devicon-ansible-plain" },
         { name: "Helm", devicon: "devicon-helm-plain" },
         { name: "NGINX Ingress", devicon: "devicon-nginx-plain" },
-        { name: "k3d / k3s", devicon: "" },
-        { name: "Redis", devicon: "devicon-redis-plain" }
+        { name: "k3d / k3s", devicon: "" }
     ],
     cicd: [
         { name: "GitHub Actions", devicon: "devicon-githubactions-plain" },
+        { name: "Azure DevOps", devicon: "devicon-azuredevops-plain" },
         { name: "GHCR", devicon: "devicon-github-plain" },
         { name: "Jenkins", devicon: "devicon-jenkins-plain" },
         { name: "Health Checks", devicon: "" },
@@ -60,17 +72,21 @@ export const techStack = {
         { name: "AWS CloudWatch", devicon: "devicon-amazonwebservices-plain-wordmark" },
         { name: "Kube-Prometheus-Stack", devicon: "" },
         { name: "Micrometer", devicon: "" },
-        { name: "Logstash", devicon: "devicon-logstash-plain" }
+        { name: "Logstash", devicon: "devicon-logstash-plain" },
+        { name: "k6", devicon: "" }
     ],
     backend: [
         { name: "FastAPI", devicon: "devicon-fastapi-plain" },
         { name: "Spring Boot", devicon: "devicon-spring-plain" },
         { name: "Spring Security", devicon: "devicon-spring-plain" },
+        { name: "Laravel", devicon: "devicon-laravel-original" },
+        { name: ".NET", devicon: "devicon-dotnetcore-plain" },
         { name: "Supabase", devicon: "devicon-supabase-plain" },
         { name: "PostgreSQL", devicon: "devicon-postgresql-plain" },
         { name: "Firebase", devicon: "devicon-firebase-plain" },
         { name: "Redis", devicon: "devicon-redis-plain" },
-        { name: "SQLAlchemy", devicon: "" }
+        { name: "SQLAlchemy", devicon: "" },
+        { name: "Testcontainers", devicon: "" }
     ],
     messaging: [
         { name: "Kafka", devicon: "devicon-apachekafka-plain" }
@@ -83,50 +99,102 @@ export const techStack = {
         { name: "Ollama", devicon: "" },
         { name: "Vision AI", devicon: "" },
         { name: "Agentic AI", devicon: "" },
-        { name: "RAG Systems", devicon: "" }
+        { name: "RAG Systems", devicon: "" },
+        { name: "ChromaDB", devicon: "" },
+        { name: "DeepSeek", devicon: "" }
     ]
 };
 
 export const certifications = [
     {
-        title: "AWS Cloud Support Associate",
+        title: "Microsoft DevOps Engineering AZ-400 Professional Certificate",
+        issuer: "Microsoft",
+        category: "devops-cloud",
+        icon: "settings",
+        color: "blue",
+        year: "2026",
+        url: "https://www.coursera.org/account/accomplishments/specialization/HREYGD3VTZLR"
+    },
+    {
+        title: "AWS Cloud Solutions Architect Professional Certificate",
         issuer: "Amazon Web Services (AWS)",
+        category: "devops-cloud",
         icon: "cloud",
         color: "amber",
         year: "2026",
-        url: "https://www.coursera.org/account/accomplishments/specialization/M6U0U9OQVOSR"
+        url: "https://www.coursera.org/account/accomplishments/specialization/ZPJZWHDWGFBI"
+    },
+    {
+        title: "AWS Cloud Support Associate",
+        issuer: "Amazon Web Services (AWS)",
+        category: "devops-cloud",
+        icon: "cloud",
+        color: "amber",
+        year: "2026",
+        url: "https://www.coursera.org/account/accomplishments/professional-cert/certificate/M6U0U9OQVOSR"
+    },
+    {
+        title: "Google IT Automation with Python Specialization",
+        issuer: "Google",
+        category: "systems",
+        icon: "python",
+        color: "blue",
+        year: "2026",
+        url: "https://www.coursera.org/account/accomplishments/specialization/UGVS6JYSF2A3"
     },
     {
         title: "Google Cloud Fundamentals: Core Infrastructure",
-        issuer: "Google Cloud",
+        issuer: "Google",
+        category: "devops-cloud",
         icon: "cloud",
         color: "blue",
-        year: "2024",
+        year: "2025",
         url: "https://www.coursera.org/account/accomplishments/verify/I9D2QHHU433I"
     },
     {
+        title: "Google IT Support Specialization",
+        issuer: "Google",
+        category: "systems",
+        icon: "wrench",
+        color: "green",
+        year: "2025",
+        url: "https://www.coursera.org/account/accomplishments/specialization/TJF7D2MPEIKO"
+    },
+    {
         title: "CCNA: Introduction to Networks",
-        issuer: "Cisco Networking Academy",
+        issuer: "Cisco",
+        category: "systems",
         icon: "globe",
         color: "cyan",
         year: "2024",
         url: "https://www.credly.com/badges/9575fc0c-f43d-4870-b20f-d2b4546b2bc6/linked_in_profile"
     },
     {
-        title: "Google IT Support Professional",
-        issuer: "Google",
-        icon: "wrench",
-        color: "green",
-        year: "2023",
-        url: "https://www.coursera.org/account/accomplishments/specialization/TJF7D2MPEIKO"
+        title: "Principles of UX/UI Design",
+        issuer: "Meta",
+        category: "frontend",
+        icon: "monitor",
+        color: "violet",
+        year: "2024",
+        url: "https://www.coursera.org/account/accomplishments/records/URH9T1WFMC23"
     },
     {
-        title: "Google IT Automation with Python",
-        issuer: "Google",
-        icon: "python",
-        color: "blue",
-        year: "2024",
-        url: "https://www.coursera.org/account/accomplishments/specialization/UGVS6JYSF2A3"
+        title: "Data Visualization",
+        issuer: "freeCodeCamp",
+        category: "frontend",
+        icon: "target",
+        color: "green",
+        year: "2023",
+        url: "https://www.freecodecamp.org/certification/noorazami/data-visualization"
+    },
+    {
+        title: "Front End Development Libraries",
+        issuer: "freeCodeCamp",
+        category: "frontend",
+        icon: "code",
+        color: "green",
+        year: "2023",
+        url: "https://www.freecodecamp.org/certification/noorazami/front-end-development-libraries"
     }
 ];
 
@@ -189,11 +257,11 @@ export const allProjects: Project[] = [
     },
     {
         title: "Go-Lumina",
-        type: "High-Performance Reverse Proxy",
-        description: "Engineered a high-concurrency reverse proxy in Go handling up to 7,500 RPS with sub-millisecond p99 latency. Eliminates upstream cache stampedes via singleflight deduplication and thread-safe LRU caching.",
+        type: "API Gateway & Distributed Caching Proxy",
+        description: "API Gateway and distributed caching proxy in Go (1.26+) featuring round-robin load balancing with active health checks, hybrid LRU/Redis caching with Stale-While-Revalidate (SWR), singleflight coalescing, circuit breaker, IP token-bucket rate limiting, and Prometheus/Grafana observability.",
         category: "devops",
         status: "active",
-        tech: ["Go", "Docker", "Singleflight", "LRU Cache", "k6", "pprof"],
+        tech: ["Go", "Redis", "Docker", "Prometheus", "Grafana", "Singleflight", "Circuit Breaker", "LRU Cache"],
         icon: "lightning",
         link: "projects/go-lumina",
         github: "https://github.com/AmiQT/go-lumina",
@@ -207,8 +275,19 @@ export const allProjects: Project[] = [
         tech: ["Flutter", "FastAPI", "Supabase", "Gemini + LangGraph", "Astro", "Cloudinary"],
         icon: "graduation",
         link: "projects/student-talent-profiling",
-        github: "https://github.com/AmiQT/student-talent-profling-app",
+        github: "https://github.com/AmiQT/student-talent-profiling-app",
         liveUrl: "https://student-talent-profiling-app.vercel.app/",
+    },
+    {
+        title: "CHEA Assistant",
+        type: "AI-Powered Workplace Companion",
+        description: "Enterprise employee AI assistant with Flutter mobile app, FastAPI backend, and Azure OpenAI (function calling & Vision OCR). Supports multimodal BM/EN chat, Generative UI cards, HITL confirmation flows, receipt OCR expense claims, proactive nudges, and 139 automated tests.",
+        category: "dev",
+        status: "active",
+        tech: ["Flutter", "FastAPI", "Python", "Azure OpenAI", "Vision OCR", "Riverpod", "Pytest"],
+        icon: "robot",
+        link: "projects/chea-assistant",
+        github: "https://github.com/AmiQT/chea_assistant",
     },
     {
         title: "Web-Pulse",

@@ -1,11 +1,11 @@
 {
-  "name": "Noor Azami - IT Portfolio",
+  "name": "Muhammad Noor Azami — DevOps, Cloud, System & AI Engineer",
   "short_name": "Noor Azami",
-  "description": "IT enthusiast and problem-solver, passionate about leveraging technology to create innovative solutions.",
+  "description": "Architecting resilient cloud infrastructure, enterprise system automation, CI/CD pipelines, and production Agentic AI systems.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#121212",
-  "theme_color": "#0a58ca",
+  "background_color": "#0d1117",
+  "theme_color": "#161b22",
   "orientation": "portrait-primary",
   "icons": [
     {

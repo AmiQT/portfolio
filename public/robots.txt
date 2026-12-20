@@ -2,7 +2,7 @@ User-agent: *
 Allow: /
 
 # Sitemap
-Sitemap: https://amiqt.github.io/portfolio/sitemap.xml
+Sitemap: https://www.noorazami.me/sitemap.xml
 
 # Additional directives for better crawling
 Disallow: /partials/
