@@ -41,7 +41,8 @@ export const techStack = {
         { name: "Figma", devicon: "devicon-figma-plain" }
     ],
     infrastructure: [
-        { name: "AWS (EC2, VPC, IAM, S3)", devicon: "devicon-amazonwebservices-plain-wordmark" },
+        { name: "AWS (VPC, ALB, ASG, RDS, EC2, IAM, S3)", devicon: "devicon-amazonwebservices-plain-wordmark" },
+        { name: "AWS SSM & Secrets Manager", devicon: "devicon-amazonwebservices-plain-wordmark" },
         { name: "AWS Cloud Support & Troubleshooting", devicon: "devicon-amazonwebservices-plain-wordmark" },
         { name: "Microsoft Azure", devicon: "devicon-azure-plain" },
         { name: "Google Cloud (GCP)", devicon: "devicon-googlecloud-plain" },
@@ -63,6 +64,7 @@ export const techStack = {
         { name: "Azure DevOps", devicon: "devicon-azuredevops-plain" },
         { name: "GHCR", devicon: "devicon-github-plain" },
         { name: "Jenkins", devicon: "devicon-jenkins-plain" },
+        { name: "Trivy & tflint (DevSecOps)", devicon: "" },
         { name: "Health Checks", devicon: "" },
         { name: "Zero Downtime", devicon: "" }
     ],
@@ -70,6 +72,7 @@ export const techStack = {
         { name: "Prometheus", devicon: "devicon-prometheus-plain" },
         { name: "Grafana", devicon: "devicon-grafana-plain" },
         { name: "AWS CloudWatch", devicon: "devicon-amazonwebservices-plain-wordmark" },
+        { name: "AWS Budgets & FinOps", devicon: "devicon-amazonwebservices-plain-wordmark" },
         { name: "Kube-Prometheus-Stack", devicon: "" },
         { name: "Micrometer", devicon: "" },
         { name: "Logstash", devicon: "devicon-logstash-plain" },
@@ -216,6 +219,24 @@ export interface Project {
 }
 
 export const allProjects: Project[] = [
+    {
+        title: "AWS-HA-Infra",
+        type: "Highly-Available Multi-Tier AWS Architecture",
+        description: "Production-style 3-tier Multi-AZ AWS infrastructure in modular Terraform (VPC, ALB, EC2 Auto Scaling, RDS PostgreSQL with Secrets Manager, SSM, CloudWatch alarms + runbooks, and FinOps budgets). Verified in CI via tflint, enforced Trivy scan, and 61-resource apply/destroy integration tests on official AWS Emulator.",
+        category: "devops",
+        status: "active",
+        tech: ["Terraform", "AWS VPC", "ALB & EC2 ASG", "RDS PostgreSQL", "Secrets Manager", "SSM", "CloudWatch & SNS", "FinOps Budgets", "GitHub Actions", "Trivy", "AWS Emulator"],
+        icon: "cloud",
+        link: "projects/aws-ha-infra",
+        github: "https://github.com/AmiQT/aws-ha-infra",
+        architecture: [
+            "Network: Multi-AZ 3-Tier VPC (Public ALB/NAT, Private App, Isolated DB + S3 Gateway Endpoint)",
+            "Compute: Internet-facing ALB + EC2 Auto Scaling Group (Target-Tracking CPU, ELB Health Checks, Rolling Refresh)",
+            "Security: SG-to-SG Chaining (ALB -> App -> DB), Zero SSH via SSM Session Manager, IMDSv2, RDS Secrets Manager",
+            "Observability & FinOps: Tier-level CloudWatch Alarms -> SNS + Incident Runbooks, VPC Flow Logs, AWS Budgets",
+            "DevSecOps CI: GitHub Actions (fmt, validate, tflint, enforced Trivy scan, 61-resource AWS Emulator integration test)"
+        ],
+    },
     {
         title: "Central-Infra",
         type: "Kubernetes Sandbox Architecture",

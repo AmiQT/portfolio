@@ -26,6 +26,7 @@ Personal portfolio built as an **Engineering Dashboard** (GitHub dark theme). Li
 
 | Project | Category | Tech |
 |---|---|---|
+| AWS-HA-Infra | DevOps | Terraform, AWS VPC/ALB/ASG/RDS, Secrets Manager, CloudWatch, FinOps, Trivy, AWS Emulator |
 | Central-Infra | DevOps | Kubernetes, Terraform, Helm, Prometheus |
 | Go-Lumina | DevOps | Go, Docker, LRU Cache, Rate Limiting |
 | Gopher-Ops | DevOps | Go, Gemini API, Docker SDK, Terraform |
