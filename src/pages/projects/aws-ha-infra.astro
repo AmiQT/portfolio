@@ -9,7 +9,7 @@ const project = {
     type: "Highly-Available Multi-Tier AWS Architecture",
     category: "devops",
     status: "active",
-    description: "Production-style three-tier Multi-AZ AWS infrastructure engineered in modular Terraform — spanning public edge, private compute, and isolated database tiers with chained Zero-Trust security groups, RDS Secrets Manager integration, SSM Session Manager access, CloudWatch observability mapped to operational runbooks, FinOps guardrails, and zero-cost 61-resource CI integration testing powered by the official AWS Emulator.",
+    description: "Production-style three-tier Multi-AZ AWS infrastructure engineered in modular Terraform — spanning public edge, private compute, and isolated database tiers with chained Zero-Trust security groups, RDS Secrets Manager integration, SSM Session Manager access, CloudWatch observability mapped to operational runbooks, FinOps guardrails, and zero-cost 65-resource CI integration testing powered by the official AWS Emulator.",
     tech: [
         "Terraform (>= 1.6)",
         "AWS VPC (Multi-AZ)",
@@ -49,7 +49,7 @@ const features = [
     {
         icon: "antenna",
         title: "Tier-Level Observability & Runbooks",
-        desc: "CloudWatch alarms across ALB (5xx, p95 latency, unhealthy hosts), ASG (CPU saturation), and RDS (CPU, storage, memory) wired to SNS, one-screen triage dashboard, CloudWatch Agent logs/metrics, VPC Flow Logs, and 4 incident runbooks.",
+        desc: "CloudWatch alarms across ALB (5xx, p95 latency, unhealthy hosts), ASG (CPU saturation, memory, disk), and RDS (CPU, storage, memory) wired to SNS, 8-widget triage dashboard (incl. RDS read/write latency), Terraform-managed app/cloud-init Log Groups, VPC Flow Logs, and 4 incident runbooks.",
     },
     {
         icon: "target",
@@ -59,7 +59,7 @@ const features = [
     {
         icon: "check-circle",
         title: "DevSecOps CI + Official AWS Emulator",
-        desc: "GitHub Actions enforces terraform fmt, validate, tflint across all 5 child modules, blocking Trivy IaC security scan (exit-code 1), and a live 61-resource terraform apply & destroy integration test against the official Rust-based AWS Emulator.",
+        desc: "GitHub Actions enforces terraform fmt, validate, tflint across all 5 child modules, blocking Trivy IaC security scan (exit-code 1), and a live 65-resource terraform apply & destroy integration test against the official Rust-based AWS Emulator.",
         highlight: true,
     },
 ];
@@ -195,7 +195,7 @@ const runbooks = [
             <h2 class="text-sm font-semibold text-white font-mono mb-4">// quick_start</h2>
             <div class="space-y-3">
                 <div>
-                    <p class="text-xs text-[#8b949e] mb-2 font-mono">Zero-Cost Local Playground (Official AWS Emulator — 61 resources)</p>
+                    <p class="text-xs text-[#8b949e] mb-2 font-mono">Zero-Cost Local Playground (Official AWS Emulator — 65 resources)</p>
                     <div class="bg-[#0d1117] border border-[#30363d] rounded-lg p-4 font-mono text-sm space-y-1">
                         <div><span class="text-green-400">$</span><span class="text-[#e6edf3]"> make emu-up &amp;&amp; make emu-apply</span></div>
                         <div><span class="text-green-400">$</span><span class="text-[#e6edf3]"> make emu-destroy &amp;&amp; make emu-down</span></div>

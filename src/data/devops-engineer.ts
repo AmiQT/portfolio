@@ -222,7 +222,7 @@ export const allProjects: Project[] = [
     {
         title: "AWS-HA-Infra",
         type: "Highly-Available Multi-Tier AWS Architecture",
-        description: "Production-style 3-tier Multi-AZ AWS infrastructure in modular Terraform (VPC, ALB, EC2 Auto Scaling, RDS PostgreSQL with Secrets Manager, SSM, CloudWatch alarms + runbooks, and FinOps budgets). Verified in CI via tflint, enforced Trivy scan, and 61-resource apply/destroy integration tests on official AWS Emulator.",
+        description: "Production-style 3-tier Multi-AZ AWS infrastructure in modular Terraform (VPC, ALB, EC2 Auto Scaling, RDS PostgreSQL with Secrets Manager, SSM, CloudWatch alarms + runbooks, and FinOps budgets). Verified in CI via tflint, enforced Trivy scan, and 65-resource apply/destroy integration tests on official AWS Emulator.",
         category: "devops",
         status: "active",
         tech: ["Terraform", "AWS VPC", "ALB & EC2 ASG", "RDS PostgreSQL", "Secrets Manager", "SSM", "CloudWatch & SNS", "FinOps Budgets", "GitHub Actions", "Trivy", "AWS Emulator"],
@@ -234,7 +234,7 @@ export const allProjects: Project[] = [
             "Compute: Internet-facing ALB + EC2 Auto Scaling Group (Target-Tracking CPU, ELB Health Checks, Rolling Refresh)",
             "Security: SG-to-SG Chaining (ALB -> App -> DB), Zero SSH via SSM Session Manager, IMDSv2, RDS Secrets Manager",
             "Observability & FinOps: Tier-level CloudWatch Alarms -> SNS + Incident Runbooks, VPC Flow Logs, AWS Budgets",
-            "DevSecOps CI: GitHub Actions (fmt, validate, tflint, enforced Trivy scan, 61-resource AWS Emulator integration test)"
+            "DevSecOps CI: GitHub Actions (fmt, validate, tflint, enforced Trivy scan, 65-resource AWS Emulator integration test)"
         ],
     },
     {

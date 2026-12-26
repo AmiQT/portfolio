@@ -13,7 +13,7 @@
 8. **Smart Attendance System** - Real-time tracking leveraging Firebase Auth and Firestore.
 
 ## ⚙️ DevOps & Cloud Infrastructure
-1. **AWS-HA-Infra** - Production-style 3-tier Multi-AZ AWS infrastructure in modular Terraform (VPC, ALB, EC2 Auto Scaling, RDS PostgreSQL with Secrets Manager, SSM Session Manager, CloudWatch alarms + incident runbooks, FinOps budgets) with tflint, enforced Trivy scan, and 61-resource AWS Emulator CI integration testing.
+1. **AWS-HA-Infra** - Production-style 3-tier Multi-AZ AWS infrastructure in modular Terraform (VPC, ALB, EC2 Auto Scaling, RDS PostgreSQL with Secrets Manager, SSM Session Manager, CloudWatch alarms + incident runbooks, FinOps budgets) with tflint, enforced Trivy scan, and 65-resource AWS Emulator CI integration testing.
 2. **Central-Infra** - Modular Kubernetes sandbox (k3d) simulating production environments. Managed via Terraform across Cluster, Platform, Apps, and Workloads layers.
 3. **Student Talent Profiling Pipeline** - Automated CI/CD (GitHub Actions -> AWS EC2) with Cloudflare Tunnel and Zero-Trust identity gating.
 4. **Resume AI Infrastructure** - Production deployment on Vercel (Frontend) and Railway (Backend) with Supabase (DB).
